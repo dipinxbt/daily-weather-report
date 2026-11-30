@@ -1,6 +1,6 @@
 # 🌍 Live World Weather Report
 
-> **🌆 Evening Update** — 2026-11-29 23:24 UTC
+> **🌆 Evening Update** — 2026-11-30 17:35 UTC
 
 > Auto-updated twice daily via GitHub Actions • Powered by [Open-Meteo](https://open-meteo.com/)
 
@@ -10,11 +10,11 @@
 
 | # | City | Country | 🕐 Local Time | 🌡️ Temp | 🌤️ Condition |
 |---|------|---------|--------------|--------|-------------|
-| 🇳🇵 | **Kathmandu** | Nepal | 05:09 AM NPT | 11.4°C | Clear Sky ☀️ |
-| 🇮🇳 | **New Delhi** | India | 04:54 AM IST | 14.4°C | Clear Sky ☀️ |
-| 🇺🇸 | **New York** | USA | 07:25 PM EDT | 8.9°C | Overcast ☁️ |
-| 🇦🇺 | **Sydney** | Australia | 09:25 AM AEST | 21.3°C | Clear Sky ☀️ |
-| 🇳🇬 | **Lagos** | Nigeria | 12:25 AM WAT | 27.9°C | Partly Cloudy ⛅ |
+| 🇳🇵 | **Kathmandu** | Nepal | 11:20 PM NPT | 12.2°C | Clear Sky ☀️ |
+| 🇮🇳 | **New Delhi** | India | 11:05 PM IST | 17.0°C | Clear Sky ☀️ |
+| 🇺🇸 | **New York** | USA | 01:35 PM EDT | 13.2°C | Partly Cloudy ⛅ |
+| 🇦🇺 | **Sydney** | Australia | 03:35 AM AEST | 17.4°C | Overcast ☁️ |
+| 🇳🇬 | **Lagos** | Nigeria | 06:35 PM WAT | 27.3°C | Mainly Clear 🌤️ |
 
 ---
 
@@ -22,63 +22,63 @@
 
 ### 🇳🇵 Kathmandu, Nepal
 
-**🌅 Morning &nbsp;|&nbsp; 🕐 05:09 AM NPT &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 11:20 PM NPT &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **11.4°C** | 10.8°C | 87% | 2.6 km/h | 0.0 mm | 0.0 |
+| **12.2°C** | 12.0°C | 87% | 1.7 km/h | 0.0 mm | 0.0 |
 
 > Clear Sky ☀️
 
 
 ### 🇮🇳 New Delhi, India
 
-**🌙 Night &nbsp;|&nbsp; 🕐 04:54 AM IST &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 11:05 PM IST &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **14.4°C** | 14.9°C | 87% | 1.7 km/h | 0.0 mm | 0.0 |
+| **17.0°C** | 17.7°C | 81% | 3.2 km/h | 0.0 mm | 0.0 |
 
 > Clear Sky ☀️
 
 
 ### 🇺🇸 New York, USA
 
-**🌇 Evening &nbsp;|&nbsp; 🕐 07:25 PM EDT &nbsp;|&nbsp; 📅 Sunday, Nov 29 2026**
+**☀️ Afternoon &nbsp;|&nbsp; 🕐 01:35 PM EDT &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **8.9°C** | 6.5°C | 75% | 8.1 km/h | 0.0 mm | 0.0 |
+| **13.2°C** | 10.3°C | 81% | 20.3 km/h | 0.0 mm | 1.5 |
 
-> Overcast ☁️
+> Partly Cloudy ⛅
 
 
 ### 🇦🇺 Sydney, Australia
 
-**🌅 Morning &nbsp;|&nbsp; 🕐 09:25 AM AEST &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 03:35 AM AEST &nbsp;|&nbsp; 📅 Tuesday, Dec 01 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **21.3°C** | 21.0°C | 50% | 14.2 km/h | 0.0 mm | 0.75 |
+| **17.4°C** | 17.3°C | 73% | 6.0 km/h | 0.0 mm | 0.0 |
 
-> Clear Sky ☀️
+> Overcast ☁️
 
 
 ### 🇳🇬 Lagos, Nigeria
 
-**🌙 Night &nbsp;|&nbsp; 🕐 12:25 AM WAT &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
+**🌇 Evening &nbsp;|&nbsp; 🕐 06:35 PM WAT &nbsp;|&nbsp; 📅 Monday, Nov 30 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **27.9°C** | 33.8°C | 87% | 8.3 km/h | 0.0 mm | 0.0 |
+| **27.3°C** | 32.6°C | 88% | 10.2 km/h | 0.0 mm | 0.05 |
 
-> Partly Cloudy ⛅
+> Mainly Clear 🌤️
 
 
 ---
 
 <div align='center'>
 
-⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-11-29 23:24 UTC*
+⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-11-30 17:35 UTC*
 
 </div>
