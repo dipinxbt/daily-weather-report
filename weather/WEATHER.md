@@ -1,6 +1,6 @@
 # 🌍 Live World Weather Report
 
-> **🌆 Evening Update** — 2026-12-06 23:41 UTC
+> **🌆 Evening Update** — 2026-12-07 17:42 UTC
 
 > Auto-updated twice daily via GitHub Actions • Powered by [Open-Meteo](https://open-meteo.com/)
 
@@ -10,11 +10,11 @@
 
 | # | City | Country | 🕐 Local Time | 🌡️ Temp | 🌤️ Condition |
 |---|------|---------|--------------|--------|-------------|
-| 🇳🇵 | **Kathmandu** | Nepal | 05:26 AM NPT | 6.7°C | Foggy 🌫️ |
-| 🇮🇳 | **New Delhi** | India | 05:11 AM IST | 14.0°C | Clear Sky ☀️ |
-| 🇺🇸 | **New York** | USA | 07:41 PM EDT | 9.2°C | Overcast ☁️ |
-| 🇦🇺 | **Sydney** | Australia | 09:41 AM AEST | 22.3°C | Partly Cloudy ⛅ |
-| 🇳🇬 | **Lagos** | Nigeria | 12:41 AM WAT | 27.9°C | Clear Sky ☀️ |
+| 🇳🇵 | **Kathmandu** | Nepal | 11:27 PM NPT | 10.3°C | Clear Sky ☀️ |
+| 🇮🇳 | **New Delhi** | India | 11:12 PM IST | 14.5°C | Partly Cloudy ⛅ |
+| 🇺🇸 | **New York** | USA | 01:42 PM EDT | 16.0°C | Partly Cloudy ⛅ |
+| 🇦🇺 | **Sydney** | Australia | 03:42 AM AEST | 16.2°C | Mainly Clear 🌤️ |
+| 🇳🇬 | **Lagos** | Nigeria | 06:42 PM WAT | 28.9°C | Mainly Clear 🌤️ |
 
 ---
 
@@ -22,63 +22,63 @@
 
 ### 🇳🇵 Kathmandu, Nepal
 
-**🌅 Morning &nbsp;|&nbsp; 🕐 05:26 AM NPT &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 11:27 PM NPT &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **6.7°C** | 5.4°C | 100% | 3.5 km/h | 0.0 mm | 0.0 |
+| **10.3°C** | 9.5°C | 84% | 1.1 km/h | 0.0 mm | 0.0 |
 
-> Foggy 🌫️
+> Clear Sky ☀️
 
 
 ### 🇮🇳 New Delhi, India
 
-**🌅 Morning &nbsp;|&nbsp; 🕐 05:11 AM IST &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 11:12 PM IST &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **14.0°C** | 13.1°C | 82% | 8.4 km/h | 0.0 mm | 0.0 |
-
-> Clear Sky ☀️
-
-
-### 🇺🇸 New York, USA
-
-**🌇 Evening &nbsp;|&nbsp; 🕐 07:41 PM EDT &nbsp;|&nbsp; 📅 Sunday, Dec 06 2026**
-
-| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
-|--------------|--------------|------------|--------|-----------------|------------|
-| **9.2°C** | 5.3°C | 78% | 19.5 km/h | 0.0 mm | 0.0 |
-
-> Overcast ☁️
-
-
-### 🇦🇺 Sydney, Australia
-
-**🌅 Morning &nbsp;|&nbsp; 🕐 09:41 AM AEST &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
-
-| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
-|--------------|--------------|------------|--------|-----------------|------------|
-| **22.3°C** | 20.2°C | 74% | 38.2 km/h | 0.0 mm | 6.8 |
+| **14.5°C** | 13.1°C | 67% | 6.7 km/h | 0.0 mm | 0.0 |
 
 > Partly Cloudy ⛅
 
 
-### 🇳🇬 Lagos, Nigeria
+### 🇺🇸 New York, USA
 
-**🌙 Night &nbsp;|&nbsp; 🕐 12:41 AM WAT &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
+**☀️ Afternoon &nbsp;|&nbsp; 🕐 01:42 PM EDT &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **27.9°C** | 34.6°C | 89% | 4.6 km/h | 0.0 mm | 0.0 |
+| **16.0°C** | 11.6°C | 70% | 31.4 km/h | 0.0 mm | 2.6 |
 
-> Clear Sky ☀️
+> Partly Cloudy ⛅
+
+
+### 🇦🇺 Sydney, Australia
+
+**🌙 Night &nbsp;|&nbsp; 🕐 03:42 AM AEST &nbsp;|&nbsp; 📅 Tuesday, Dec 08 2026**
+
+| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
+|--------------|--------------|------------|--------|-----------------|------------|
+| **16.2°C** | 15.2°C | 66% | 6.5 km/h | 0.0 mm | 0.0 |
+
+> Mainly Clear 🌤️
+
+
+### 🇳🇬 Lagos, Nigeria
+
+**🌇 Evening &nbsp;|&nbsp; 🕐 06:42 PM WAT &nbsp;|&nbsp; 📅 Monday, Dec 07 2026**
+
+| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
+|--------------|--------------|------------|--------|-----------------|------------|
+| **28.9°C** | 34.4°C | 81% | 9.4 km/h | 0.0 mm | 0.05 |
+
+> Mainly Clear 🌤️
 
 
 ---
 
 <div align='center'>
 
-⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-12-06 23:41 UTC*
+⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-12-07 17:42 UTC*
 
 </div>
