@@ -1,6 +1,6 @@
 # 🌍 Live World Weather Report
 
-> **🌆 Evening Update** — 2026-12-23 22:21 UTC
+> **🌆 Evening Update** — 2026-12-24 12:52 UTC
 
 > Auto-updated twice daily via GitHub Actions • Powered by [Open-Meteo](https://open-meteo.com/)
 
@@ -10,11 +10,11 @@
 
 | # | City | Country | 🕐 Local Time | 🌡️ Temp | 🌤️ Condition |
 |---|------|---------|--------------|--------|-------------|
-| 🇳🇵 | **Kathmandu** | Nepal | 04:06 AM NPT | 10.9°C | Partly Cloudy ⛅ |
-| 🇮🇳 | **New Delhi** | India | 03:51 AM IST | 13.7°C | Clear Sky ☀️ |
-| 🇺🇸 | **New York** | USA | 06:21 PM EDT | 13.5°C | Overcast ☁️ |
-| 🇦🇺 | **Sydney** | Australia | 08:21 AM AEST | 19.3°C | Clear Sky ☀️ |
-| 🇳🇬 | **Lagos** | Nigeria | 11:21 PM WAT | 28.4°C | Clear Sky ☀️ |
+| 🇳🇵 | **Kathmandu** | Nepal | 06:37 PM NPT | 12.6°C | Mainly Clear 🌤️ |
+| 🇮🇳 | **New Delhi** | India | 06:22 PM IST | 19.8°C | Clear Sky ☀️ |
+| 🇺🇸 | **New York** | USA | 08:52 AM EDT | 15.8°C | Light Rain 🌧️ |
+| 🇦🇺 | **Sydney** | Australia | 10:52 PM AEST | 15.5°C | Drizzle 🌦️ |
+| 🇳🇬 | **Lagos** | Nigeria | 01:52 PM WAT | 31.1°C | Mainly Clear 🌤️ |
 
 ---
 
@@ -22,63 +22,63 @@
 
 ### 🇳🇵 Kathmandu, Nepal
 
-**🌙 Night &nbsp;|&nbsp; 🕐 04:06 AM NPT &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
+**🌇 Evening &nbsp;|&nbsp; 🕐 06:37 PM NPT &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **10.9°C** | 8.5°C | 50% | 2.4 km/h | 0.0 mm | 0.0 |
+| **12.6°C** | 11.0°C | 63% | 3.6 km/h | 0.0 mm | 0.0 |
 
-> Partly Cloudy ⛅
+> Mainly Clear 🌤️
 
 
 ### 🇮🇳 New Delhi, India
 
-**🌙 Night &nbsp;|&nbsp; 🕐 03:51 AM IST &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
+**🌇 Evening &nbsp;|&nbsp; 🕐 06:22 PM IST &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **13.7°C** | 13.9°C | 96% | 5.6 km/h | 0.0 mm | 0.0 |
+| **19.8°C** | 21.1°C | 79% | 5.6 km/h | 0.0 mm | 0.0 |
 
 > Clear Sky ☀️
 
 
 ### 🇺🇸 New York, USA
 
-**🌇 Evening &nbsp;|&nbsp; 🕐 06:21 PM EDT &nbsp;|&nbsp; 📅 Wednesday, Dec 23 2026**
+**🌅 Morning &nbsp;|&nbsp; 🕐 08:52 AM EDT &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **13.5°C** | 10.3°C | 83% | 22.9 km/h | 0.0 mm | 0.0 |
+| **15.8°C** | 10.0°C | 92% | 50.0 km/h | 0.5 mm | 0.0 |
 
-> Overcast ☁️
+> Light Rain 🌧️
 
 
 ### 🇦🇺 Sydney, Australia
 
-**🌅 Morning &nbsp;|&nbsp; 🕐 08:21 AM AEST &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 10:52 PM AEST &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **19.3°C** | 17.4°C | 55% | 16.7 km/h | 0.0 mm | 3.95 |
+| **15.5°C** | 12.0°C | 82% | 28.5 km/h | 0.2 mm | 0.0 |
 
-> Clear Sky ☀️
+> Drizzle 🌦️
 
 
 ### 🇳🇬 Lagos, Nigeria
 
-**🌙 Night &nbsp;|&nbsp; 🕐 11:21 PM WAT &nbsp;|&nbsp; 📅 Wednesday, Dec 23 2026**
+**☀️ Afternoon &nbsp;|&nbsp; 🕐 01:52 PM WAT &nbsp;|&nbsp; 📅 Thursday, Dec 24 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **28.4°C** | 34.4°C | 87% | 10.2 km/h | 0.0 mm | 0.0 |
+| **31.1°C** | 36.6°C | 67% | 11.7 km/h | 0.0 mm | 7.2 |
 
-> Clear Sky ☀️
+> Mainly Clear 🌤️
 
 
 ---
 
 <div align='center'>
 
-⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-12-23 22:21 UTC*
+⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-12-24 12:52 UTC*
 
 </div>
