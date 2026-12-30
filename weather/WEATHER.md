@@ -1,6 +1,6 @@
 # 🌍 Live World Weather Report
 
-> **🌆 Evening Update** — 2026-12-30 13:16 UTC
+> **🌆 Evening Update** — 2026-12-30 23:00 UTC
 
 > Auto-updated twice daily via GitHub Actions • Powered by [Open-Meteo](https://open-meteo.com/)
 
@@ -10,11 +10,11 @@
 
 | # | City | Country | 🕐 Local Time | 🌡️ Temp | 🌤️ Condition |
 |---|------|---------|--------------|--------|-------------|
-| 🇳🇵 | **Kathmandu** | Nepal | 07:01 PM NPT | 12.8°C | Clear Sky ☀️ |
-| 🇮🇳 | **New Delhi** | India | 06:46 PM IST | 13.1°C | Overcast ☁️ |
-| 🇺🇸 | **New York** | USA | 09:16 AM EDT | 1.6°C | Partly Cloudy ⛅ |
-| 🇦🇺 | **Sydney** | Australia | 11:16 PM AEST | 20.5°C | Light Drizzle 🌦️ |
-| 🇳🇬 | **Lagos** | Nigeria | 02:16 PM WAT | 31.3°C | Clear Sky ☀️ |
+| 🇳🇵 | **Kathmandu** | Nepal | 04:45 AM NPT | 9.0°C | Partly Cloudy ⛅ |
+| 🇮🇳 | **New Delhi** | India | 04:30 AM IST | 8.9°C | Clear Sky ☀️ |
+| 🇺🇸 | **New York** | USA | 07:00 PM EDT | 1.7°C | Clear Sky ☀️ |
+| 🇦🇺 | **Sydney** | Australia | 09:00 AM AEST | 20.9°C | Overcast ☁️ |
+| 🇳🇬 | **Lagos** | Nigeria | 12:00 AM WAT | 28.2°C | Mainly Clear 🌤️ |
 
 ---
 
@@ -22,63 +22,63 @@
 
 ### 🇳🇵 Kathmandu, Nepal
 
-**🌇 Evening &nbsp;|&nbsp; 🕐 07:01 PM NPT &nbsp;|&nbsp; 📅 Wednesday, Dec 30 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 04:45 AM NPT &nbsp;|&nbsp; 📅 Thursday, Dec 31 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **12.8°C** | 11.8°C | 65% | 1.0 km/h | 0.0 mm | 0.0 |
-
-> Clear Sky ☀️
-
-
-### 🇮🇳 New Delhi, India
-
-**🌇 Evening &nbsp;|&nbsp; 🕐 06:46 PM IST &nbsp;|&nbsp; 📅 Wednesday, Dec 30 2026**
-
-| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
-|--------------|--------------|------------|--------|-----------------|------------|
-| **13.1°C** | 11.1°C | 69% | 9.6 km/h | 0.0 mm | 0.0 |
-
-> Overcast ☁️
-
-
-### 🇺🇸 New York, USA
-
-**🌅 Morning &nbsp;|&nbsp; 🕐 09:16 AM EDT &nbsp;|&nbsp; 📅 Wednesday, Dec 30 2026**
-
-| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
-|--------------|--------------|------------|--------|-----------------|------------|
-| **1.6°C** | -2.6°C | 89% | 14.8 km/h | 0.0 mm | 0.35 |
+| **9.0°C** | 6.8°C | 64% | 4.1 km/h | 0.0 mm | 0.0 |
 
 > Partly Cloudy ⛅
 
 
-### 🇦🇺 Sydney, Australia
+### 🇮🇳 New Delhi, India
 
-**🌙 Night &nbsp;|&nbsp; 🕐 11:16 PM AEST &nbsp;|&nbsp; 📅 Wednesday, Dec 30 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 04:30 AM IST &nbsp;|&nbsp; 📅 Thursday, Dec 31 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **20.5°C** | 20.6°C | 79% | 15.5 km/h | 0.03 mm | 0.0 |
+| **8.9°C** | 6.3°C | 79% | 9.7 km/h | 0.0 mm | 0.0 |
 
-> Light Drizzle 🌦️
+> Clear Sky ☀️
+
+
+### 🇺🇸 New York, USA
+
+**🌇 Evening &nbsp;|&nbsp; 🕐 07:00 PM EDT &nbsp;|&nbsp; 📅 Wednesday, Dec 30 2026**
+
+| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
+|--------------|--------------|------------|--------|-----------------|------------|
+| **1.7°C** | -2.5°C | 67% | 10.7 km/h | 0.0 mm | 0.0 |
+
+> Clear Sky ☀️
+
+
+### 🇦🇺 Sydney, Australia
+
+**🌅 Morning &nbsp;|&nbsp; 🕐 09:00 AM AEST &nbsp;|&nbsp; 📅 Thursday, Dec 31 2026**
+
+| 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
+|--------------|--------------|------------|--------|-----------------|------------|
+| **20.9°C** | 21.3°C | 74% | 12.0 km/h | 0.0 mm | 1.25 |
+
+> Overcast ☁️
 
 
 ### 🇳🇬 Lagos, Nigeria
 
-**☀️ Afternoon &nbsp;|&nbsp; 🕐 02:16 PM WAT &nbsp;|&nbsp; 📅 Wednesday, Dec 30 2026**
+**🌙 Night &nbsp;|&nbsp; 🕐 12:00 AM WAT &nbsp;|&nbsp; 📅 Thursday, Dec 31 2026**
 
 | 🌡️ Temperature | 🤔 Feels Like | 💧 Humidity | 💨 Wind | 🌧️ Precipitation | 🔆 UV Index |
 |--------------|--------------|------------|--------|-----------------|------------|
-| **31.3°C** | 37.8°C | 70% | 8.8 km/h | 0.0 mm | 6.85 |
+| **28.2°C** | 34.4°C | 90% | 9.2 km/h | 0.0 mm | 0.0 |
 
-> Clear Sky ☀️
+> Mainly Clear 🌤️
 
 
 ---
 
 <div align='center'>
 
-⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-12-30 13:16 UTC*
+⏱️ *Next update in ~12 hours &nbsp;•&nbsp; Last run: 2026-12-30 23:00 UTC*
 
 </div>
